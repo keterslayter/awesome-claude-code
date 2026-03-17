@@ -205,6 +205,7 @@
 
 ### Config Managers
 
+- [Caliber](https://github.com/rely-ai-org/caliber) by [Rely AI](https://github.com/rely-ai-org) - CLI that fingerprints your codebase and generates tailored AI agent configs (CLAUDE.md, .cursor/rules/, AGENTS.md, skills) for Claude Code, Cursor, and Codex. Scores your setup 0–100 and auto-discovers relevant MCP servers for your stack.
 - [claude-rules-doctor](https://github.com/nulone/claude-rules-doctor) by [nulone](https://github.com/nulone) - CLI that detects dead `.claude/rules/` files by checking if `paths:` globs actually match files in your repo. Catches silent rule failures where renamed directories or typos in glob patterns cause rules to never apply. Features CI mode (exit 1 on dead rules), JSON output, and verbose mode showing matched files.
 - [ClaudeCTX](https://github.com/foxj77/claudectx) by [John Fox](https://github.com/foxj77) - claudectx lets you switch your entire Claude Code configuration with a single command.
 
