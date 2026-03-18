@@ -280,6 +280,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-thinking-patch**](https://github.com/aleks-apostle/claude-code-thinking-patch) (38 ⭐) - Make Claude Code's thinking blocks visible by default without pressing ctrl+o.
 - [**claudecode-macmenu**](https://github.com/PiXeL16/claudecode-macmenu) (32 ⭐) - A Mac Menu for Claude Code that notifies when Claude is done and shows insights.
 - [**ccheckpoints**](https://github.com/p32929/ccheckpoints) (26 ⭐) - A checkpoint system for Claude Code CLI that automatically tracks your coding sessions.
+- [**caliber**](https://github.com/rely-ai-org/caliber) (23 ⭐) - CLI that fingerprints your codebase and generates tailored AI agent configs (CLAUDE.md, .cursor/rules/, AGENTS.md, skills, MCPs) for Claude Code, Cursor, and Codex. Scores your setup 0–100.
 - [**cc-monitor-rs**](https://github.com/ZhangHanDong/cc-monitor-rs) (22 ⭐) - Real-time Claude Code usage monitor with native UI built using Rust and Makepad.
 - [**ClaudeUsageBar**](https://github.com/Artzainnn/ClaudeUsageBar) (22 ⭐) - Track your Claude.ai usage right from your Mac menu bar.
 - [**claude-code-test-runner**](https://github.com/firstloophq/claude-code-test-runner) (20 ⭐) - An automated E2E natural language test runner built on Claude Code.
